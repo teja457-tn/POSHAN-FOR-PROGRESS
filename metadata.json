@@ -1,0 +1,8 @@
+{
+  "name": "Poshan for Progress",
+  "description": "My Daily Nutrition Tracker – Personalized Nutrition Dashboard for children, teenagers, and adults aged 4-60 using ICMR-NIN Indian dietary recommendations, with AI Food Scanner and English/Telugu accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
